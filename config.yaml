@@ -1,0 +1,23 @@
+reddit:
+  subreddit: "politics"
+  post_limit: 200
+  max_comments_per_post: 1000
+  user_agent: "stance-mining/0.1 by yourname"
+paths:
+  raw_dir: "data/raw"
+  posts_csv: "data/processed/posts.csv"
+  comments_raw: "data/processed/comments_raw.parquet"
+  comments_clean: "data/processed/comments.parquet"
+  labels_to_annotate: "data/labels/labels_to_annotate.csv"
+  labels_labeled: "data/labels/labels_labeled.csv"
+  preds_parquet: "data/labels/preds.parquet"
+  metrics_dir: "data/metrics"
+  sample_comments: "data/sample/sample_comments.csv"
+model:
+  ngram_low: 1
+  ngram_high: 2
+  min_df: 2
+  class_weight: "balanced"
+  val_ratio: 0.15
+  test_ratio: 0.15
+
